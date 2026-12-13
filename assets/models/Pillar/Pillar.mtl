@@ -1,0 +1,4 @@
+newmtl PillarMaterial1
+Kd 1 1 1
+map_Kd ../../textures/Concrete1.png
+

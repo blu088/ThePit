@@ -1,0 +1,7 @@
+newmtl GearMaterial1
+Kd 1 1 1
+map_Kd Gear.jpg
+
+newmtl GearMaterial2
+Kd 1 1 1
+

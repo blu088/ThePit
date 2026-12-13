@@ -1,0 +1,7 @@
+newmtl BoltMaterial1
+Kd 1 1 1
+map_Kd Bolt.jpg
+
+newmtl BoltMaterial2
+Kd 1 1 1
+

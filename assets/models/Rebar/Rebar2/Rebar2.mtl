@@ -1,0 +1,11 @@
+newmtl Rebar2Material1
+Kd 1 1 1
+map_Kd Texture1.png
+
+newmtl Rebar2Material2
+Kd 1 1 1
+map_Kd Texture2.png
+
+newmtl Rebar2Material3
+Kd 1 1 1
+

@@ -1,0 +1,7 @@
+newmtl NutMaterial1
+Kd 1 1 1
+map_Kd Nut.jpg
+
+newmtl NutMaterial2
+Kd 1 1 1
+
